@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: Analysis code and harmonised dataset for "Machine learning prediction of nanostructured lipid carrier particle size from pooled literature data"
+message: If you use this code or dataset, please cite the manuscript.
+type: software
+authors:
+  - family-names: Tan
+    given-names: Jixuan
+  - family-names: Chen
+    given-names: Zixuan
+  - family-names: Zhang
+    given-names: Chenyu
+  - family-names: Fan
+    given-names: Xiran
+  - family-names: Zhang
+    given-names: Shuang
+  - family-names: Cui
+    given-names: Chunying
+  - family-names: Wang
+    given-names: Yaoqi
+license: MIT

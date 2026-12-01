@@ -1,0 +1,24 @@
+[
+ {
+  "lipid": "GMS",
+  "n_train": 385,
+  "n_test": 139,
+  "n_test_studies": 8,
+  "r2": 0.0349436471931609,
+  "mae_model": 60.89861756017757,
+  "mae_baseline": 63.77388489208633,
+  "mae_model_equal_weight": 63.178975124570584,
+  "mae_baseline_equal_weight": 59.12718288084464
+ },
+ {
+  "lipid": "Precirol ATO 5",
+  "n_train": 452,
+  "n_test": 72,
+  "n_test_studies": 4,
+  "r2": 0.035193059825021966,
+  "mae_model": 90.73261727420676,
+  "mae_baseline": 89.88236111111112,
+  "mae_model_equal_weight": 95.72730473620787,
+  "mae_baseline_equal_weight": 93.33322463768116
+ }
+]
